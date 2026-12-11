@@ -21,9 +21,9 @@
 
 ## 레시피 데이터 동기화
 
-🔥 요새 핫한 인기 레시피는 `pokemon-quest/cooking-data.js`에서 주 2회(월·목 11시) 갱신됩니다.
-이 저장소의 `cooking-data.js`는 `.github/workflows/sync-recipes.yml`이 1시간마다 원본을 확인해
-바뀌었으면 자동 커밋합니다(수동: `gh workflow run sync-recipes.yml -R seyeonac4-cell/cooking`).
+🔥 요새 핫한 인기 레시피는 `pokemon-quest/cooking-data.js`가 원본입니다. 정기 작업
+「🍳 요새 핫한 인기 레시피 업데이트」(월·목 11시)가 그 파일을 갱신한 뒤 이 저장소의
+`cooking-data.js`에도 같은 내용을 복사해 push합니다(같은 내용이면 push 생략).
 
 ## 설치
 
